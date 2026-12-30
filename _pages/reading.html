@@ -1,0 +1,17 @@
+---
+title: Reading Archive
+permalink: /resources/reading/
+layout: editorial-page
+nav_section: Resources
+kicker: 02 / Reading archive
+description: A chronological record of articles, ideas, and discoveries worth revisiting.
+---
+<div class="article-top"><a href="{{ '/resources/' | relative_url }}">← Back to resources</a></div>
+{% assign reading_items = site.data.recent_reading | sort: 'read_date' | reverse %}
+{% assign years = reading_items | group_by_exp: 'item', "item.read_date | date: '%Y'" %}
+{% for group in years %}
+<section class="section" aria-labelledby="reading-{{ group.name }}">
+  <div class="section-heading"><div class="section-identity"><h2 id="reading-{{ group.name }}">{{ group.name }}<span class="period">.</span></h2></div></div>
+  {% include reading-list.html items=group.items %}
+</section>
+{% endfor %}

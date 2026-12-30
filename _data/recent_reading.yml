@@ -1,0 +1,5 @@
+- title: "Beating Neural Nets with Code"
+  author: "Jiayi Weng"
+  read_date: 2026-12-30
+  url: "https://trinkle23897.github.io/beating-neural-nets/"
+  description: "一种值得关注的智能实现路径：让编码 Agent 在程序空间迭代探索，以可复用的启发式代码完成部分原本依赖神经网络的任务。"

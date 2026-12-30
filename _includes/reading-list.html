@@ -1,0 +1,11 @@
+{% assign reading_items = include.items | default: site.data.recent_reading %}
+{% assign reading_limit = include.limit | default: reading_items.size %}
+<div class="editorial-list reading-list">
+  {% for item in reading_items limit: reading_limit %}
+  <article class="entry">
+    <div class="entry-meta"><time datetime="{{ item.read_date | date_to_xmlschema }}">Read {{ item.read_date | date: '%b %-d, %Y' }}</time><span>{{ item.author | escape }}</span></div>
+    <h3 class="entry-title"><a href="{{ item.url | escape }}">{{ item.title | escape }} ↗</a></h3>
+    <p class="entry-excerpt">{{ item.description | escape }}</p>
+  </article>
+  {% endfor %}
+</div>
