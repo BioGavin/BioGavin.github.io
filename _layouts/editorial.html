@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <meta name="theme-color" content="#F5F3ED">
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/css/still-thinking.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <a class="wordmark" href="{{ '/' | relative_url }}" aria-label="Still Thinking home">Still Thinking<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.nav_section == item.title or page.layout == 'editorial-post' and item.title == 'Writing' %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="main" class="{% if page.is_home %}home-main{% else %}page-main{% endif %}">
+    {{ content }}
+  </main>
+  <footer class="site-footer frame">
+    <div><a class="footer-brand" href="{{ '/' | relative_url }}">Still Thinking.</a><p>Different questions, enduring curiosity.</p></div>
+    <div class="footer-links"><a href="https://github.com/BioGavin">GitHub ↗</a><a href="https://scholar.google.com/citations?user=VWEHvGIAAAAJ">Scholar ↗</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div>
+    <div class="copyright">© {{ 'now' | date: '%Y' }} Zhenyi Zhou</div>
+  </footer>
+</body>
+</html>

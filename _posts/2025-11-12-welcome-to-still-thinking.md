@@ -1,7 +1,8 @@
 ---
 title: "Welcome to Still Thinking"
 date: 2025-11-12
-categories: [Thinking]
+categories: [Introduction]
+permalink: /thinking/welcome-to-still-thinking/
 tags: [life, uncertainty, PhD]
 ---
 

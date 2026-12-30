@@ -1,0 +1,17 @@
+---
+layout: editorial
+---
+<div class="frame article-page">
+  <div class="article-top"><a href="{{ '/writing/' | relative_url }}">← All writing</a></div>
+  <article class="article">
+    <header class="article-heading">
+      <p class="eyebrow"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%b %-d, %Y' }}</time>{% if page.categories.size > 0 %} · {{ page.categories | first | escape }}{% endif %}</p>
+      <h1>{{ page.title | escape }}</h1>
+    </header>
+    <div class="prose">{{ content }}</div>
+    {% if page.tags.size > 0 %}
+      <aside class="article-tags" aria-label="Topics">{% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</aside>
+    {% endif %}
+    <footer class="article-end"><a class="text-link" href="{{ '/writing/' | relative_url }}">← Back to writing</a></footer>
+  </article>
+</div>

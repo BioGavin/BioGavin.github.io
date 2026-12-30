@@ -1,4 +1,26 @@
 ---
-layout: home
-author_profile: true
+layout: editorial
+is_home: true
 ---
+<div class="frame">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Biology × AI × Beyond</p>
+      <h1 id="hero-title">Still<br> thinking<span>.</span></h1>
+      <p class="hero-lead">I’m Zhenyi Zhou. I study biology and AI, and write about questions that keep me curious.</p>
+      <a class="text-link" href="{{ '/writing/' | relative_url }}">Explore my writing <span aria-hidden="true">↗</span></a>
+    </div>
+    <figure class="hero-figure">
+      <img src="{{ '/assets/images/form-information-original.png' | relative_url }}" width="922" height="556" alt="Abstract cobalt-blue ribbons and filaments inspired by molecular forms on a delicate coordinate grid; the approved original conceptual illustration, not scientific data." fetchpriority="high">
+      <figcaption><span>FIG. 01</span> <span>Form / Information · Illustration</span></figcaption>
+    </figure>
+  </section>
+  <section class="section latest" aria-labelledby="latest-title">
+    <div class="section-heading"><div class="section-identity"><span class="section-no">01 /</span><h2 id="latest-title">Latest writing</h2></div><a class="text-link" href="{{ '/writing/' | relative_url }}">All writing ↗</a></div>
+    {% include editorial-post-list.html posts=site.posts limit=3 compact=true %}
+  </section>
+  <section class="section resource-teaser" aria-labelledby="resource-title">
+    <div class="section-heading"><div class="section-identity"><span class="section-no">02 /</span><h2 id="resource-title">Resources</h2></div><a class="text-link" href="{{ '/resources/' | relative_url }}">Browse resources ↗</a></div>
+    <p>A small collection of useful things worth returning to: tools, articles, learning material and ideas.</p>
+  </section>
+</div>

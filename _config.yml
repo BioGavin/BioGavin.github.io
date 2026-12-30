@@ -21,7 +21,7 @@ title                    : "Still Thinking"
 title_separator          : "-"
 subtitle                 : "About biology, AI, and beyond."
 name                     : "Zhenyi Zhou"
-description              : "Personal notes on biology, AI, and beyond."
+description              : "Different questions, enduring curiosity. Personal writing and resources by Zhenyi Zhou."
 url                      : "https://BioGavin.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -201,6 +201,8 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - /design-system # local reference, not published pages
+  - AGENTS.md
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:
@@ -242,7 +244,7 @@ timezone: Asia/Shanghai # https://en.wikipedia.org/wiki/List_of_tz_database_time
 
 
 # Pagination with jekyll-paginate
-paginate: 5 # amount of posts to show
+paginate: # Writing includes the complete archive; no homepage pagination
 paginate_path: /page:num/
 
 # Pagination with jekyll-paginate-v2
@@ -329,8 +331,8 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
+      layout: editorial-post
+      author_profile: false
       read_time: true
       comments: # true
       share: true
