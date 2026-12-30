@@ -3,6 +3,8 @@ title: "Welcome to Still Thinking"
 date: 2025-11-12
 categories: [Introduction]
 permalink: /thinking/welcome-to-still-thinking/
+cover_image: /assets/images/welcome-to-still-thinking-cover.png
+cover_alt: "Still Thinking. A vast, cobalt-blue cosmos with galaxies and orbital paths, inviting endless curiosity."
 tags: [life, uncertainty, PhD]
 description: "A space to slow down, collect thoughts on science, AI, and life, and stay curious about the questions that remain unanswered."
 ---
