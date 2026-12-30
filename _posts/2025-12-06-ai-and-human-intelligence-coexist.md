@@ -2,6 +2,8 @@
 title: "AI 与人类智能并行共存"
 date: 2025-12-06
 categories: [Thinking]
+cover_image: /assets/images/ai-and-human-intelligence-coexist-cover.png
+cover_alt: "有机分支与钴蓝几何信息网络彼此连接，象征两种智能并行共存。"
 tags: [AI, intelligence, philosophy, cognition]
 ---
 
