@@ -4,6 +4,7 @@ date: 2025-11-12
 categories: [Introduction]
 permalink: /thinking/welcome-to-still-thinking/
 tags: [life, uncertainty, PhD]
+description: "A space to slow down, collect thoughts on science, AI, and life, and stay curious about the questions that remain unanswered."
 ---
 
 I’m currently a Ph.D. student in pharmacy, approaching the end of my doctoral journey — a phase that feels both conclusive and uncertain. Finishing a Ph.D. doesn’t really mean finding all the answers; if anything, it often opens up more questions about where to go next.

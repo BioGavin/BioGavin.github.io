@@ -5,6 +5,7 @@ categories: [Thinking]
 cover_image: /assets/images/research-taste-cover.png
 cover_alt: "雾中的森林与山脉，一条钴蓝色路线蜿蜒通向尚待探索的地方。"
 tags: [taste, research, thinking]
+description: "什么样的科学问题值得投入？从科研品味出发，反思研究方向的选择，以及判断力如何在长期探索中形成。"
 ---
 
 近日，我又读了西湖大学今年六月的一篇推文[《为什么科学研究，品味很重要？｜潘建伟评述杨振宁》](https://mp.weixin.qq.com/s/720OM3GldksYOwsBs067_g)。

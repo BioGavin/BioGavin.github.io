@@ -5,6 +5,7 @@ categories: [Thinking]
 cover_image: /assets/images/ai-and-human-intelligence-coexist-cover.png
 cover_alt: "有机分支与钴蓝几何信息网络彼此连接，象征两种智能并行共存。"
 tags: [AI, intelligence, philosophy, cognition]
+description: "从人类智能与 AI 的本质差异出发，思考两种智能如何并行、互补，以及 AI 如何成为人类智能的拓展。"
 ---
 
 # 看起来智能的 AI
