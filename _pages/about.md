@@ -7,7 +7,7 @@ kicker: 03 / About this space
 ---
 
 <div class="about-layout" markdown="0">
-  <img class="about-portrait" src="{{ '/assets/images/IMG_6744.jpg' | relative_url }}" alt="Portrait of Zhenyi Zhou" width="240" height="240" loading="lazy" />
+  <img class="about-portrait" src="{{ '/assets/images/github-avatar.jpg' | relative_url }}" alt="Zhenyi Zhou’s GitHub avatar" width="240" height="240" loading="lazy" />
   <div class="about-copy">
     <p>I’m <strong>Zhenyi Zhou</strong>. I study biology and AI, and I’m curious about the questions that connect science, technology, creativity, and life.</p>
     <p>I started <em>Still Thinking</em> in 2025 as a quiet place to collect my thoughts. It isn’t confined to a particular subject or a finished set of conclusions. It is an ongoing record of the questions I ask, what I learn, and how my thinking changes.</p>
