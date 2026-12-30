@@ -1,7 +1,9 @@
 ---
-title: "科学研究的 Taste"
+title: "科学研究的品味（Research Taste）"
 date: 2025-11-15
 categories: [Thinking]
+cover_image: /assets/images/research-taste-cover.png
+cover_alt: "雾中的森林与山脉，一条钴蓝色路线蜿蜒通向尚待探索的地方。"
 tags: [taste, research, thinking]
 ---
 
