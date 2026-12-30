@@ -8,6 +8,11 @@ layout: editorial
       <p class="eyebrow"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%b %-d, %Y' }}</time>{% if page.categories.size > 0 %} · {{ page.categories | first | escape }}{% endif %}</p>
       <h1>{{ page.title | escape }}</h1>
     </header>
+    {% if page.cover_image %}
+    <figure class="article-cover">
+      <img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}" width="1536" height="1024" fetchpriority="high">
+    </figure>
+    {% endif %}
     <div class="prose">{{ content }}</div>
     {% if page.tags.size > 0 %}
       <aside class="article-tags" aria-label="Topics">{% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag | escape }}</a>{% endfor %}</aside>

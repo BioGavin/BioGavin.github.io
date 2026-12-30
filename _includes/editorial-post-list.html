@@ -2,11 +2,20 @@
 {% assign post_limit = include.limit | default: post_items.size %}
 <div class="editorial-list{% if include.compact %} editorial-list--compact{% endif %}">
   {% for post in post_items limit: post_limit %}
-    <article class="entry">
+    {% assign show_cover = false %}
+    {% if include.show_covers and post.cover_image %}{% assign show_cover = true %}{% endif %}
+    <article class="entry{% if show_cover %} entry--with-cover{% endif %}">
+      {% if show_cover %}<div class="entry-copy">{% endif %}
       <div class="entry-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>{% if post.categories.size > 0 %}<span>{{ post.categories | first | escape }}</span>{% endif %}</div>
       <h{% if include.compact %}3{% else %}2{% endif %} class="entry-title"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h{% if include.compact %}3{% else %}2{% endif %}>
       {% assign desc = post.description | default: post.content | strip_html | normalize_whitespace %}
       {% if desc != '' %}<p class="entry-excerpt">{{ desc | truncate: 135 | escape }}</p>{% endif %}
+      {% if show_cover %}
+      </div>
+      <a class="entry-cover" href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}">
+        <img src="{{ post.cover_image | relative_url }}" alt="" loading="lazy">
+      </a>
+      {% endif %}
     </article>
   {% endfor %}
 </div>
